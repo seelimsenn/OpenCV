@@ -1,7 +1,7 @@
 import cv2
 import numpy as np
 
-img = cv2.imread("klon.jpg")
+img = cv2.imread("gorseller/klon.jpg")
 dimension = img.shape
 print(dimension)
 

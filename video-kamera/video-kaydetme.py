@@ -2,7 +2,7 @@ import cv2
 
 cap = cv2.VideoCapture(0)
 
-fileName = "/Users/selimsen/Desktop/Opev_CV/webcam.mp4"
+fileName = "webcam.mp4"
 codec = cv2.VideoWriter_fourcc(*'mp4v')
 frameRate = 30
 resolution = (1920, 1080)

@@ -1,8 +1,8 @@
 import cv2
 import numpy as np
 
-img1 = cv2.imread('bitwise1.png')
-img2 = cv2.imread('bitwise2.png')
+img1 = cv2.imread('gorseller/bitwise1.png')
+img2 = cv2.imread('gorseller/bitwise2.png')
 
 bit_and = cv2.bitwise_and(img1, img2)
 bit_or = cv2.bitwise_or(img1, img2)

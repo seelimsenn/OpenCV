@@ -15,7 +15,7 @@ cv2.destroyAllWindows()
 
 #########################################
 
-# cap = cv2.VideoCapture("antalya.mp4")
+# cap = cv2.VideoCapture("gorseller/antalya.mp4")
 
 # while True:
 #     ret, frame = cap.read()

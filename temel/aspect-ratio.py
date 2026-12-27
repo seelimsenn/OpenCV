@@ -18,7 +18,7 @@ def resizewithaspectratio(img, width = None, height = None, inter = cv2.INTER_AR
 
     return cv2.resize(img, dimension, interpolation = inter)
 
-img = cv2.imread("klon.jpg")
+img = cv2.imread("gorseller/klon.jpg")
 img1 = resizewithaspectratio(img, width = None, height = 600, inter = cv2.INTER_AREA)
 
 cv2.imshow("Original:", img)

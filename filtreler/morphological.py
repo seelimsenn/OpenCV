@@ -1,7 +1,7 @@
 import cv2
 import numpy as np
  
-img = cv2.imread('resim.jpg', cv2.IMREAD_GRAYSCALE)
+img = cv2.imread('gorseller/resim.jpg', cv2.IMREAD_GRAYSCALE)
 kernel = np.ones((5,5),np.uint8)
 
 erosion = cv2.erode(img,kernel,iterations = 1)

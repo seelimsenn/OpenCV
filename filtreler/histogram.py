@@ -12,7 +12,7 @@ import matplotlib.pyplot as plt
 # plt.show()
 
 
-img = cv2.imread("smile.jpg")
+img = cv2.imread("gorseller/smile.jpg")
 b, g, r = cv2.split(img)
 cv2.imshow("img", img)
 

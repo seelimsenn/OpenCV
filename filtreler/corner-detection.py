@@ -1,8 +1,8 @@
 import cv2
 import numpy as np
 
-img = cv2.imread('text.png')
-img1 = cv2.imread('contour.png')
+img = cv2.imread('gorseller/text.png')
+img1 = cv2.imread('gorseller/contour.png')
 
 gray = cv2.cvtColor(img1,cv2.COLOR_BGR2GRAY)
 

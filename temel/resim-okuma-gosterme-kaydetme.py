@@ -1,6 +1,6 @@
 import cv2
 
-img = cv2.imread("klon.jpg", 0)
+img = cv2.imread("gorseller/klon.jpg", 0)
 # print(img)
 cv2.namedWindow("image", cv2.WINDOW_NORMAL)
 

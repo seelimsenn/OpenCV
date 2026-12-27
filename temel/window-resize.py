@@ -1,7 +1,7 @@
 import cv2
 
 cv2.namedWindow("Klon")
-img = cv2.imread("klon.jpg")
+img = cv2.imread("gorseller/klon.jpg")
 
 img = cv2.resize(img, (640, 480))
 

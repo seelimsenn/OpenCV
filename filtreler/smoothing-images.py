@@ -1,9 +1,9 @@
 import cv2
 import numpy as np
 
-img_filter = cv2.imread("filter.png")
-img_median = cv2.imread("median.png")
-img_bilateral = cv2.imread("bilateral.png")
+img_filter = cv2.imread("gorseller/filter.png")
+img_median = cv2.imread("gorseller/median.png")
+img_bilateral = cv2.imread("gorseller/bilateral.png")
 
 blur = cv2.blur(img_filter, (5, 5))
 blur_g = cv2.GaussianBlur(img_filter, (5, 5), cv2.BORDER_DEFAULT)

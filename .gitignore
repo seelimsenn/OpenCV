@@ -1,2 +1,8 @@
 .venv/
 requirements.txt
+.DS_Store
+__pycache__/
+
+# betiklerin yazdığı dosyalar
+klon1.jpg
+webcam.mp4
